@@ -49,16 +49,23 @@ function renderInterests(items) {
 function renderProjects(items) {
   const el = $('#projects-list');
   if (!el) return;
-  el.innerHTML = items.map(p => `
-    <div class="row-item">
-      <span class="row-lang">${esc(p.language)}</span>
-      <div class="row-body">
-        <h4>${esc(p.name)}</h4>
-        <p>${esc(p.description)}</p>
+  el.innerHTML = items.map(p => {
+    const links = Array.isArray(p.links) && p.links.length
+      ? p.links
+      : (p.url ? [{ label: 'view', url: p.url }] : []);
+    return `
+      <div class="row-item">
+        <span class="row-lang">${esc(p.language)}</span>
+        <div class="row-body">
+          <h4>${esc(p.name)}</h4>
+          <p>${esc(p.description)}</p>
+        </div>
+        <div class="row-links">
+          ${links.map(link => `<a class="row-link" href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} &#8599;</a>`).join('')}
+        </div>
       </div>
-      <a class="row-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">view &#8599;</a>
-    </div>
-  `).join('');
+    `;
+  }).join('');
 }
 
 /* -- Render: experience timeline --------------------------------- */
