@@ -1,22 +1,67 @@
 [
   {
     "category": "systems & architecture",
-    "items": ["Computer architecture", "Operating systems", "Computer networks"],
+    "items": [
+      "Computer architecture",
+      "Operating systems",
+      "Computer networks",
+      "gem5",
+      "RISC-V",
+      "Computer Networks"
+    ],
     "rank": 1
   },
   {
     "category": "programming",
-    "items": ["C / C++", "Python", "SQL", "Bash"],
+    "items": [
+      "C / C++",
+      "Python",
+      "SQL",
+      "Bash",
+      "SQL (Basics)"
+    ],
     "rank": 2
   },
   {
     "category": "mathematics",
-    "items": ["Discrete mathematics", "Linear algebra", "Optimization", "Probability", "Abstract algebra"],
+    "items": [
+      "Discrete mathematics",
+      "Linear algebra",
+      "Optimization",
+      "Probability",
+      "Abstract algebra"
+    ],
     "rank": 3
   },
   {
     "category": "tooling",
-    "items": ["Git", "Linux", "CMake"],
+    "items": [
+      "Git",
+      "Linux",
+      "CMake",
+      "Jupyter"
+    ],
     "rank": 4
+  },
+  {
+    "category": "machine learning",
+    "items": [
+      "PyTorch",
+      "scikit-learn",
+      "NumPy",
+      "pandas",
+      "LSTM",
+      "GRU",
+      "TCN"
+    ],
+    "rank": 5
+  },
+  {
+    "category": "AI assistants",
+    "items": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "rank": 6
   }
 ]
