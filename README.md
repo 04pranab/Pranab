@@ -62,6 +62,14 @@ Each project emphasizes **fundamental understanding** over breadth or polish.
 
 ---
 
+
+## Selected Work — CV Update
+
+- **Dengue serotype/genotype assignment:** Project internship at Manipal Institute of Virology, MAHE; envelope-gene analysis, with manuscript in preparation. [DOI: 10.5281/zenodo.25268542](https://doi.org/10.5281/zenodo.25268542).
+- **UQ-RUL:** Uncertainty-aware remaining useful life prediction on NASA C-MAPSS, comparing classical ML, temporal networks, and a condition-aware probabilistic model. [Repository](https://github.com/04pranab/UQ-RUL) · [DOI: 10.5281/zenodo.25185301](https://doi.org/10.5281/zenodo.25185301).
+- **LowBit Trace Corpus:** 2,600 deterministic C programs spanning branch/cache pattern pairs and single-pattern baselines, with gem5 RISC-V simulation and native x86-64 performance traces.
+- **Network Ingress Subsystem in C:** Deterministic packet processing with fixed-size buffers, protocol parsers, and no dynamic memory allocation.
+
 ## 🌐 Live Portfolio & Links
 
 - 🌍 Website: https://04pranab.github.io/Pranab/
