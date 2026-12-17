@@ -65,10 +65,15 @@ Each project emphasizes **fundamental understanding** over breadth or polish.
 
 ## Selected Work — CV Update
 
-- **Dengue serotype/genotype assignment:** Project internship at Manipal Institute of Virology, MAHE; envelope-gene analysis, with manuscript in preparation. [DOI: 10.5281/zenodo.25268542](https://doi.org/10.5281/zenodo.25268542).
+- **Maths for All:** Inclusive mathematics arcade with arithmetic, fractions, geometry, number puzzles and traffic-planning games; progression, achievements, leaderboards and accessibility-conscious controls. [Live site](https://04pranab.github.io/maths-for-all/) · [Code](https://github.com/04pranab/maths-for-all) · [DOI: 10.5281/zenodo.25268084](https://doi.org/10.5281/zenodo.25268084).
+- **Dengue serotype/genotype assignment:** Project internship at Manipal Institute of Virology, MAHE; envelope-gene serotyping and genotype/lineage assignment with grouped evaluation. Manuscript in preparation.
 - **UQ-RUL:** Uncertainty-aware remaining useful life prediction on NASA C-MAPSS, comparing classical ML, temporal networks, and a condition-aware probabilistic model. [Repository](https://github.com/04pranab/UQ-RUL) · [DOI: 10.5281/zenodo.25185301](https://doi.org/10.5281/zenodo.25185301).
 - **LowBit Trace Corpus:** 2,600 deterministic C programs spanning branch/cache pattern pairs and single-pattern baselines, with gem5 RISC-V simulation and native x86-64 performance traces.
 - **Network Ingress Subsystem in C:** Deterministic packet processing with fixed-size buffers, protocol parsers, and no dynamic memory allocation.
+
+## Researcher Identifier
+
+- ORCID: [0009-0002-1773-971X](https://orcid.org/0009-0002-1773-971X)
 
 ## 🌐 Live Portfolio & Links
 
