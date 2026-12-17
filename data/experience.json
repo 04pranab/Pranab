@@ -1,17 +1,22 @@
 [
   {
     "id": 1,
-    "org": "Research Intern, Manipal Institute of Virology",
-    "date": "Mar 2026 — present",
-    "description": "Working on VAE-based modeling of long-term genomic data for dengue serotype analysis, with an emphasis on representation learning and computational handling of large biological datasets.",
+    "org": "Project Intern, Manipal Institute of Virology, MAHE",
+    "date": "May 2026 — present",
+    "description": "Working on VAE-based modeling of long-term genomic data for dengue serotype analysis, with an emphasis on representation learning and computational handling of large biological datasets. The project assigns dengue serotypes/genotypes from envelope genes in a two-student team; manuscript in preparation. Built a VQ-VAE (1,485 bp to 371 codes) and Transformer-ensemble pipeline using 99%-identity grouped splits to limit data leakage. Serotyping made no errors on held-out groups (India 169/169; world 1,349/1,349), while a nearest-neighbour baseline performed equally. For genotype/lineage assignment across 3,898 GenBank sequences, lookup achieved 99.7% genotype accuracy and clearly beat the Transformer. Reliability rules declined all 317 non-dengue control sequences.",
     "skills": [
       "Python",
       "Deep Learning",
       "Variational Autoencoders",
       "Representation Learning",
-      "Genomic Data"
+      "Genomic Data",
+      "VQ-VAE",
+      "Transformers",
+      "Sequence Analysis",
+      "Genotype Assignment",
+      "Leakage-Controlled Evaluation"
     ],
-    "outcomes": "Developing computational approaches for representing and analysing long-term genomic data.",
+    "outcomes": "Built and evaluated a dengue envelope-gene assignment pipeline; held-out serotyping results were error-free, nearest-neighbour matched the serotyping model, and lookup outperformed the Transformer for genotype assignment. Manuscript in preparation. DOI: 10.5281/zenodo.25268542.",
     "rank": 1
   },
   {
