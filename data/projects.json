@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "LowBIt — benchmarking toolkit",
-    "description": "An open-source suite of lightweight, deterministic microbenchmarks for computer architecture and ML performance evaluation. LB-ML-001 implements the transformer scaled dot-product attention kernel with reproducible workloads and reference validation. The LowBit Trace Corpus (v1; v2 in progress) generated 2,600 deterministic C programs: all 50×50 branch/cache pattern pairs and 100 single-pattern baselines. It collected gem5 RISC-V simulation and native x86-64 perf data for all programs as labelled traces for prediction models.",
+    "description": "A reproducible microbenchmark suite for studying branch-prediction and cache behaviour across RISC-V and x86-64. The trace corpus pairs controlled branch/cache patterns with gem5 simulations and native performance measurements, creating labelled data for architecture-characterisation and prediction experiments. The current corpus contains 2,600 deterministic C programs spanning 50×50 branch/cache pattern pairs and 100 single-pattern baselines.",
     "language": "C / CMake",
     "languages": [
       "C",
@@ -16,7 +16,7 @@
   {
     "id": 2,
     "name": "net-ingress",
-    "description": "A network ingress subsystem written in C, built to understand what actually happens to raw bytes when they first enter an operating system, before a socket or application-level interface processes them. The implementation uses fixed-size buffers, protocol parsers, and no dynamic memory allocation.",
+    "description": "A C-based network-ingress subsystem that follows packets from raw bytes through bounded parsing before application-level socket abstractions. Fixed-size buffers and explicit protocol parsers keep memory use and control flow predictable, with no dynamic allocation.",
     "language": "C",
     "languages": [
       "C"
@@ -29,7 +29,7 @@
   {
     "id": 3,
     "name": "os-symmetry-synchronization",
-    "description": "Operating-system synchronization modelled using permutation groups, with scheduling in S_n, mutual exclusion as stabilizers, and round-robin fairness as cyclic actions, verified computationally in Python.",
+    "description": "A mathematical model of OS scheduling and synchronization using permutation groups: schedules as elements of Sₙ, mutual exclusion as stabilizer constraints, and round-robin fairness as cyclic actions. Python checks provide computational validation of the algebraic model.",
     "language": "Python",
     "languages": [
       "Python"
@@ -42,7 +42,7 @@
   {
     "id": 4,
     "name": "network-queue-control",
-    "description": "A variational approach to network queue control showing that constant-rate packet injection minimizes delay and queue growth under convex cost models, linking calculus of variations with OS networking.",
+    "description": "Models packet injection as a variational optimisation problem. Under convex queue-cost assumptions, it derives constant-rate injection as a delay- and queue-growth-minimising policy, connecting calculus of variations with network control.",
     "language": "Python",
     "languages": [
       "Python"
@@ -55,7 +55,7 @@
   {
     "id": 5,
     "name": "energy-optimal-cpu-scheduler",
-    "description": "An educational exploration of energy-aware CPU scheduling, studying how execution timing can minimise power for fixed workloads and illustrating DVFS and performance-power trade-offs in modern processors.",
+    "description": "An optimisation-based exploration of energy-aware CPU scheduling. Models execution timing and DVFS trade-offs for fixed workloads to examine the balance between processor energy use and performance.",
     "language": "Python",
     "languages": [
       "Python"
@@ -68,7 +68,7 @@
   {
     "id": 6,
     "name": "UQ-RUL — Uncertainty-Aware Remaining Useful Life Prediction",
-    "description": "Benchmarked classical machine learning, temporal networks (LSTM, GRU, TCN), and a condition-aware probabilistic model on NASA C-MAPSS. The proposed model did not beat simpler baselines; gradient boosting and GRU gave the lowest test RMSE. Studied calibration, conformal recalibration, selective prediction, ablations, and robustness. DOI: 10.5281/zenodo.25185301.",
+    "description": "Evaluates classical machine learning and temporal models for remaining-useful-life prediction on NASA C-MAPSS, comparing gradient boosting, LSTM, GRU, TCN and a condition-aware probabilistic approach. Examines calibration, conformal recalibration, selective prediction, ablations and robustness; simpler baselines achieved the lowest test RMSE.",
     "language": "Python",
     "languages": [
       "Python"
@@ -76,6 +76,49 @@
     "status": "Research",
     "focus": "Machine Learning / Uncertainty / Predictive Maintenance",
     "url": "https://github.com/04pranab/UQ-RUL",
-    "rank": 2
+    "rank": 2,
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/04pranab/UQ-RUL"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.5281/zenodo.25185301"
+      }
+    ],
+    "doi": "10.5281/zenodo.25185301"
+  },
+  {
+    "id": 7,
+    "name": "Maths for All — Inclusive Mathematics Arcade",
+    "description": "An inclusive, browser-based mathematics arcade built around short, retry-friendly learning loops. The release brings together arithmetic, fractions, geometry, number puzzles and traffic-planning games, alongside player progression, achievements, leaderboards, keyboard-friendly controls and responsive layouts. Built with vanilla HTML, CSS and JavaScript, with Cloudflare Workers and D1 supporting its backend. Guest play remains available; production research-data collection is disabled.",
+    "language": "JavaScript / HTML / CSS",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Cloudflare Workers",
+      "D1"
+    ],
+    "status": "Active",
+    "focus": "Inclusive Education / Educational Technology / Mathematics",
+    "url": "https://04pranab.github.io/maths-for-all/",
+    "rank": 7,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://04pranab.github.io/maths-for-all/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/04pranab/maths-for-all"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.5281/zenodo.25268084"
+      }
+    ],
+    "doi": "10.5281/zenodo.25268084"
   }
 ]
