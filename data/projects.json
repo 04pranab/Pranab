@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "LowBIt — benchmarking toolkit",
-    "description": "An open-source suite of lightweight, deterministic microbenchmarks for computer architecture and ML performance evaluation. LB-ML-001 implements the transformer scaled dot-product attention kernel with reproducible workloads and reference validation.",
+    "description": "An open-source suite of lightweight, deterministic microbenchmarks for computer architecture and ML performance evaluation. LB-ML-001 implements the transformer scaled dot-product attention kernel with reproducible workloads and reference validation. The LowBit Trace Corpus (v1; v2 in progress) generated 2,600 deterministic C programs: all 50×50 branch/cache pattern pairs and 100 single-pattern baselines. It collected gem5 RISC-V simulation and native x86-64 perf data for all programs as labelled traces for prediction models.",
     "language": "C / CMake",
     "languages": [
       "C",
@@ -16,7 +16,7 @@
   {
     "id": 2,
     "name": "net-ingress",
-    "description": "A network ingress subsystem written in C, built to understand what actually happens to raw bytes when they first enter an operating system, before a socket or application-level interface processes them.",
+    "description": "A network ingress subsystem written in C, built to understand what actually happens to raw bytes when they first enter an operating system, before a socket or application-level interface processes them. The implementation uses fixed-size buffers, protocol parsers, and no dynamic memory allocation.",
     "language": "C",
     "languages": [
       "C"
@@ -24,7 +24,7 @@
     "status": "Active",
     "focus": "Operating Systems / Networking",
     "url": "https://github.com/04pranab/net-ingress",
-    "rank": 2
+    "rank": 3
   },
   {
     "id": 3,
@@ -37,7 +37,7 @@
     "status": "Research",
     "focus": "Operating Systems / Abstract Algebra / Mathematical Modelling",
     "url": "https://github.com/04pranab/os-symmetry-synchronization",
-    "rank": 3
+    "rank": 4
   },
   {
     "id": 4,
@@ -50,7 +50,7 @@
     "status": "Research",
     "focus": "Networking / Mathematical Optimisation",
     "url": "https://github.com/04pranab/network-queue-control",
-    "rank": 4
+    "rank": 5
   },
   {
     "id": 5,
@@ -63,6 +63,19 @@
     "status": "Research",
     "focus": "Operating Systems / CPU Scheduling / Energy Efficiency",
     "url": "https://github.com/04pranab/energy-optimal-cpu-scheduler",
-    "rank": 5
+    "rank": 6
+  },
+  {
+    "id": 6,
+    "name": "UQ-RUL — Uncertainty-Aware Remaining Useful Life Prediction",
+    "description": "Benchmarked classical machine learning, temporal networks (LSTM, GRU, TCN), and a condition-aware probabilistic model on NASA C-MAPSS. The proposed model did not beat simpler baselines; gradient boosting and GRU gave the lowest test RMSE. Studied calibration, conformal recalibration, selective prediction, ablations, and robustness. DOI: 10.5281/zenodo.25185301.",
+    "language": "Python",
+    "languages": [
+      "Python"
+    ],
+    "status": "Research",
+    "focus": "Machine Learning / Uncertainty / Predictive Maintenance",
+    "url": "https://github.com/04pranab/UQ-RUL",
+    "rank": 2
   }
 ]
