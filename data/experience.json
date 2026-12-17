@@ -16,7 +16,7 @@
       "Genotype Assignment",
       "Leakage-Controlled Evaluation"
     ],
-    "outcomes": "Built and evaluated a dengue envelope-gene assignment pipeline; held-out serotyping results were error-free, nearest-neighbour matched the serotyping model, and lookup outperformed the Transformer for genotype assignment. Manuscript in preparation. DOI: 10.5281/zenodo.25268542.",
+    "outcomes": "Built and evaluated a dengue envelope-gene assignment pipeline; held-out serotyping results were error-free, nearest-neighbour matched the serotyping model, and lookup outperformed the Transformer for genotype assignment. Manuscript in preparation.",
     "rank": 1
   },
   {
