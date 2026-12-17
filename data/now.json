@@ -1,5 +1,5 @@
 {
-  "updated": "Feb 2026",
+  "updated": "Dec 2026",
   "reading": [
     {
       "title": "RISC-V Manual Volume I: User-Level ISA",
@@ -12,8 +12,8 @@
   ],
   "building": [
     {
-      "title": "RISC-V Microbenchmarks in C",
-      "note": "RISC-V-First Platform for Branch-Prediction and Cache-Behavior Characterization"
+      "title": "LowBit Trace Corpus (v1; v2 in progress)",
+      "note": "2,600 deterministic C branch/cache benchmarks with gem5 RISC-V simulation and native x86-64 perf traces, supporting prediction-model research."
     },
     {
       "title": "Formalizing Sn scheduler model",
