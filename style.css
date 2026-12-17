@@ -1563,3 +1563,11 @@ kbd {
   .blog-source-card { grid-template-columns: 28px 1fr; gap: .6rem; }
 }
 
+
+
+/* Project resource links */
+.row-links{display:flex;align-items:center;justify-content:flex-end;gap:.85rem;flex-wrap:wrap;}
+.orcid-profile{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.9rem 0 0;padding:.65rem .75rem;border:1px solid var(--line-soft);border-radius:8px;color:var(--muted);font:500 .72rem 'IBM Plex Mono',monospace;text-decoration:none;letter-spacing:.04em;}
+.orcid-profile span{color:var(--teal);}
+.orcid-profile:hover{border-color:var(--teal);color:var(--ink-on-paper);}
+@media(max-width:700px){.row-links{justify-content:flex-start;}}
