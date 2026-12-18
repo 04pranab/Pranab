@@ -5,16 +5,16 @@
     "note": "A RISC-V-first benchmark ecosystem for branch-prediction and cache-behavior characterization. The planned taxonomy combines controlled branch and cache patterns into 500 small, deterministic C programs, providing a reproducible basis for architectural characterization.",
     "status": "In Prep"
   },
+  {   
+    "id": 2,
+    "title": "Dengue Serotype and Genotype Assignment from Envelope Genes",
+    "note": "Two-student project at Manipal Institute of Virology, MAHE. Uses a VQ-VAE and Transformer-ensemble pipeline with 99%-identity grouped splits, alongside nearest-neighbour and lookup baselines. Manuscript in preparation.",
+    "status": "In Prep"
+  },
   {
     "id": 3,
     "title": "OS Synchronization as Symmetry Restrictions in Sn",
     "note": "Formalization of synchronization as symmetry restrictions in Sn is complete, along with defining and refining a metric on the space for geometric analysis. Pending work includes interpreting the metric structure and tuning model hyperparameters.",
     "status": "In Halt"
-  },
-  {
-    "id": 2,
-    "title": "Dengue Serotype and Genotype Assignment from Envelope Genes",
-    "note": "Two-student project at Manipal Institute of Virology, MAHE. Uses a VQ-VAE and Transformer-ensemble pipeline with 99%-identity grouped splits, alongside nearest-neighbour and lookup baselines. Manuscript in preparation.",
-    "status": "In Prep"
   }
 ]
