@@ -37,7 +37,7 @@
     "status": "Research",
     "focus": "Operating Systems / Abstract Algebra / Mathematical Modelling",
     "url": "https://github.com/04pranab/os-symmetry-synchronization",
-    "rank": 4
+    "rank": 5
   },
   {
     "id": 4,
@@ -50,7 +50,7 @@
     "status": "Research",
     "focus": "Networking / Mathematical Optimisation",
     "url": "https://github.com/04pranab/network-queue-control",
-    "rank": 5
+    "rank": 6
   },
   {
     "id": 5,
@@ -63,7 +63,7 @@
     "status": "Research",
     "focus": "Operating Systems / CPU Scheduling / Energy Efficiency",
     "url": "https://github.com/04pranab/energy-optimal-cpu-scheduler",
-    "rank": 6
+    "rank": 7
   },
   {
     "id": 6,
@@ -93,7 +93,7 @@
     "id": 7,
     "name": "Maths for All — Inclusive Mathematics Arcade",
     "description": "An inclusive, browser-based mathematics arcade built around short, retry-friendly learning loops. The release brings together arithmetic, fractions, geometry, number puzzles and traffic-planning games, alongside player progression, achievements, leaderboards, keyboard-friendly controls and responsive layouts. Built with vanilla HTML, CSS and JavaScript, with Cloudflare Workers and D1 supporting its backend. Guest play remains available; production research-data collection is disabled.",
-    "language": "JS/HTML/CSS",
+    "language": "JS/HTML",
     "languages": [
       "JavaScript",
       "HTML",
@@ -104,7 +104,7 @@
     "status": "Active",
     "focus": "Inclusive Education / Educational Technology / Mathematics",
     "url": "https://04pranab.github.io/maths-for-all/",
-    "rank": 7,
+    "rank": 4,
     "links": [
       {
         "label": "Live site",
