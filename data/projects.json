@@ -93,7 +93,7 @@
     "id": 7,
     "name": "Maths for All — Inclusive Mathematics Arcade",
     "description": "An inclusive, browser-based mathematics arcade built around short, retry-friendly learning loops. The release brings together arithmetic, fractions, geometry, number puzzles and traffic-planning games, alongside player progression, achievements, leaderboards, keyboard-friendly controls and responsive layouts. Built with vanilla HTML, CSS and JavaScript, with Cloudflare Workers and D1 supporting its backend. Guest play remains available; production research-data collection is disabled.",
-    "language": "JavaScript / HTML / CSS",
+    "language": "JS/HTML/CSS",
     "languages": [
       "JavaScript",
       "HTML",
